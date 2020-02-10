@@ -57,9 +57,13 @@ As a first pass, we can see if this is going to work for a typical Zener diode. 
 
 The value of a diode's breakdown voltage is constrained by the physics of the [p-n junction](https://en.wikipedia.org/wiki/P%E2%80%93n_junction) (there are other types of diodes, but we'll only consider junction diodes here), so you can't create a diode with an arbitrarily small breakdown voltage.  A quick review of some commercial supply sites shows that Zener diodes with breakdown voltages (called the Zener voltage, or `V_z`, for these) of 2.4 V, 3.0 V, and 3.3 V are the lowest-Vz models commonly available.  From browsing electronics forums, I've heard rumors of 1V Zener diodes, but I didn't find any of these for sale.  
 
-For simplicity, then, let's assume a diode with a 3V breakdown voltage.  Placed in series with a 50 Ohm resistor, that leaves a voltage drop of 2V over the resistor, for which Ohm's law gives us an expected current draw of 40mA through our simple circuit.  At first pass, at least, it looks like this might be able to work.   
+For simplicity, then, let's assume a diode with a 3V breakdown voltage.  Placed in series with a 50 Ohm resistor, that leaves a voltage drop of 2V over the resistor, for which Ohm's law gives us an expected current draw of 40mA through our simple circuit.  On the back of the envelope, at least, it looks like this might be able to work.   
 
+For a more detailed understanding of how the diode circuit will behave, we'll need to do some work with the [Shockley diode equation](https://en.wikipedia.org/wiki/Shockley_diode_equation) and take some measurements using a real diode.  That's next!
 
 # References
 
 https://electronics.stackexchange.com/questions/162071/randomising-diode
+https://en.wikipedia.org/wiki/Diode_modelling
+https://en.wikipedia.org/wiki/Diode#Shockley_diode_equation
+https://en.wikipedia.org/wiki/Shockley_diode_equation
