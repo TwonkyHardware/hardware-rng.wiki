@@ -70,3 +70,5 @@ https://en.wikipedia.org/wiki/Diode_modelling
 https://en.wikipedia.org/wiki/Diode#Shockley_diode_equation
 
 https://en.wikipedia.org/wiki/Shockley_diode_equation
+
+https://electronics.stackexchange.com/questions/480311/basic-diode-question
