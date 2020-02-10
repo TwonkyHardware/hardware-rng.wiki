@@ -64,6 +64,9 @@ For a more detailed understanding of how the diode circuit will behave, we'll ne
 # References
 
 https://electronics.stackexchange.com/questions/162071/randomising-diode
+
 https://en.wikipedia.org/wiki/Diode_modelling
+
 https://en.wikipedia.org/wiki/Diode#Shockley_diode_equation
+
 https://en.wikipedia.org/wiki/Shockley_diode_equation
