@@ -13,14 +13,15 @@ Both of these are well below our max current of 100mA.  It's easier to measure v
 
 |          |  3.3 V    |   5.0 V   |
 |----------|-----------|-----------|
+| Voltage drops:                   |
 | DV-1     |  1.72 V   |  2.54 V   |
 | DV-2     |  1.41 V   |  2.08 V   |
 | DV-12    |  3.10 V   |  4.66 V   |
-|          |           |           |
+| Calculated current:              |
 | I-1      |  27.9 mA  | 41.2 mA   |
 | I-2      |  27.6 mA  | 40.6 mA   |
 | I-12     |  27.5 mA  | 41.3 mA   |
 
-We're definitely in the right ballpark!  The basic functionality check is successful: I know how everything is supposed to work, and it does work that way within reasonable tolerance.  We do not that in both source voltage cases, we have a little less to work with than the nominal 3.3V and 5.0V, having measured 3.1V and 4.7V, respectively.  That's not too unusual.
+We're definitely in the right ballpark!  The basic functionality check is successful: I know how everything is supposed to work, and it does work that way within reasonable tolerance.  We can quickly note, too, that in both source voltage cases we measured total voltages less than the nominal 3.3V and 5.0V (3.1V and 4.7V, respectively).  That's not too unusual.
 
 # Zener diode testing
