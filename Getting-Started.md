@@ -25,3 +25,19 @@ Both of these are well below our max current of 100mA.  It's easier to measure v
 We're definitely in the right ballpark!  The basic functionality check is successful: I know how everything is supposed to work, and it does work that way within reasonable tolerance.  We can quickly note, too, that in both source voltage cases we measured total voltages less than the nominal 3.3V and 5.0V (3.1V and 4.7V, respectively).  That's not too unusual.
 
 # Zener diode testing
+Analyzing a circuit that contains a diode is more complicated than a simple use of Ohm's Law, unfortunately.  When introducing our Zener diode, we'll have to use the Shockley Equation:
+
+I = I<sub>S</sub>(e<sup>V<sub>D</sub>/nV<sub>T</sub></sup> - 1)
+
+where
+* **I** is the current through the diode.  This is one of our variables.
+
+* **V<sub>D</sub>** is the voltage drop across the diode.  This is our other variable.
+
+* **I<sub>S</sub>** is the **saturation current**, also called the **scale current**, under reverse bias.  This is a constant (roughly speaking; it may drift over time) that's characteristic of the diode.
+
+* **n** is the **ideality factor**, also called the **quality factor** or **emission coefficient.  Like I<sub>S</sub>, this is a constant and a characteristic of the diode.  A mathematically ideal diode will have `n=1`.
+
+* **V<sub>T</sub>** is the **thermal voltage**; this represents the operating temperature 'T' of the diode converted into thermodynamic units by multiplying it by the constant factor (k/q), where 'k' is the Boltzmann constant and 'q' is the charge of the electron: V<sub>T</sub> = kT/q.  We'll be operating our diode at room temperature, for which the value of the thermal voltage is V<sub>T</sub> = 25.8563 mV.  For our purposes, we can take this to be a constant, and we won't worry about it further.
+
+So 'I' and 'V<sub>D</sub>' are our unknown variables, while 'I<sub>S</sub>' and 'n' are constant parameters.  Unfortunately, the diode's spec sheet doesn't tell us what 'I<sub>S</sub>' and 'n' are.  This means we'll have to measure them, which is going to add an extra step to the process.
